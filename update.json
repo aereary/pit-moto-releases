@@ -1,7 +1,7 @@
 {
-  "versionCode": 64,
-  "versionName": "1.1.53",
-  "downloadUrl": "https://raw.githubusercontent.com/aereary/pit-moto-releases/main/downloads/Pit_Moto_1.1.53_Premium.apk",
-  "notes": "Premium is now the main interface. One-tap update preparation opens Android’s installer after SHA-256 verification. Real bundled 2026 calendar and standings, Panama session timeline, favorite teams, spoiler protection, and configurable haptics. Original widget resources preserved. Live results and rider photos are not yet connected.",
-  "sha256": "e5fc3d1f8468dd8428515b0c8d855291a4f984af9cf0b82d19992465c241ede0"
+  "versionCode": 65,
+  "versionName": "1.1.54",
+  "downloadUrl": "https://raw.githubusercontent.com/aereary/pit-moto-releases/main/downloads/Pit_Moto_1.1.54_Premium.apk",
+  "notes": "Circuit artwork repositioned above the divider. Automatic next-season selection, off-season home, periodic calendar and news refresh, official test alerts and notification preferences. Background refresh depends on Android and source availability. Original widgets preserved.",
+  "sha256": "e4c6dc7c52be5ca918057f508fda4aaf43b51fb2c3a7fe235745bc0ded4fdbea"
 }
