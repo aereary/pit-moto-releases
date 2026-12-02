@@ -1,7 +1,7 @@
 {
-  "versionCode": 62,
-  "versionName": "1.1.51",
-  "downloadUrl": "https://raw.githubusercontent.com/aereary/pit-moto-releases/main/downloads/Pit_Moto_1.1.51_Premium_V3.apk",
-  "notes": "App updates in My Paddock.\nAutomatic update checking, release notes and download progress.\nOriginal widgets preserved.",
-  "sha256": "f06069ed9464a2b9cd0be5140d5c4e6a129d15bc7b6ed8b6387167a61ddea45b"
+  "versionCode": 63,
+  "versionName": "1.1.52",
+  "downloadUrl": "https://raw.githubusercontent.com/aereary/pit-moto-releases/main/downloads/Pit_Moto_1.1.52_Premium_V3.apk",
+  "notes": "Refined navigation: understated chevrons instead of diagonal arrows, removed the pink circle, and made the whole race card tappable. Original widgets preserved.",
+  "sha256": "4f857bd8a392e3694f3ec190344d559a0f47c068619608a531cca713be2da512"
 }
